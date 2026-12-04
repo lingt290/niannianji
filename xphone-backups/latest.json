@@ -1,6 +1,6 @@
 {
   "version": "1.8",
-  "exportDate": "2026-12-04T17:42:22.105Z",
+  "exportDate": "2026-12-04T17:44:00.437Z",
   "appName": "小手机",
   "schema": {
     "memoryTriggerWords": true,
@@ -45822,6 +45822,20 @@
             "workerOwner": "ed2b67d3-30c0-4c16-b92f-c505f660e596"
           },
           {
+            "id": "frequency:char_mwg8k618_vsgxrm:1796333714172.093",
+            "kind": "frequency",
+            "characterId": "char_mwg8k618_vsgxrm",
+            "conversationId": "conv_1794650964670",
+            "dueAt": 1796333714172.093,
+            "createdAt": 1796353719998,
+            "proactiveEpoch": 0,
+            "catchUp": true,
+            "attempts": 2,
+            "retryAt": 1796406221384,
+            "status": "done",
+            "workerOwner": "ed2b67d3-30c0-4c16-b92f-c505f660e596"
+          },
+          {
             "id": "frequency:char_mx5m2ons_32dfun:1796302984235.3633",
             "kind": "frequency",
             "characterId": "char_mx5m2ons_32dfun",
@@ -45835,20 +45849,6 @@
             "status": "pending",
             "workerOwner": "ed2b67d3-30c0-4c16-b92f-c505f660e596",
             "error": "Failed to fetch"
-          },
-          {
-            "id": "frequency:char_mwg8k618_vsgxrm:1796333714172.093",
-            "kind": "frequency",
-            "characterId": "char_mwg8k618_vsgxrm",
-            "conversationId": "conv_1794650964670",
-            "dueAt": 1796333714172.093,
-            "createdAt": 1796353719998,
-            "proactiveEpoch": 0,
-            "catchUp": true,
-            "attempts": 2,
-            "retryAt": 1796406221384,
-            "status": "done",
-            "workerOwner": "ed2b67d3-30c0-4c16-b92f-c505f660e596"
           },
           {
             "id": "frequency:char_mx5ndhnv_ggxbux:1796336246023.8132",
@@ -48694,7 +48694,7 @@
         "id": "group_proactive_activity:conv_mx5xup30_09qart"
       },
       {
-        "owner": "be85ab6e-8631-45bd-a6fc-5dc297d7aeb1",
+        "owner": "b3c9f49d-2260-4a84-80dc-2726872ae703",
         "expiresAt": 0,
         "id": "group_proactive_lease_v1"
       },
@@ -66383,7 +66383,7 @@
         "expiresAt": "2026-11-30T11:53:00.000Z",
         "status": "expired",
         "createdAt": "2026-11-30T10:25:04.806Z",
-        "updatedAt": "2026-12-04T17:42:11.118Z",
+        "updatedAt": "2026-12-04T17:43:11.118Z",
         "acceptAt": "2026-11-30T10:25:19.806Z",
         "acceptedAt": "2026-11-30T10:26:06.457Z",
         "turnCount": 0,
